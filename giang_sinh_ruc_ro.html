@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giáng Sinh An Lành 🎄</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif;color:#fff}
+  body{
+    min-height:100vh;overflow-x:hidden;display:grid;place-items:center;text-align:center;
+    background:radial-gradient(ellipse at 50% 15%,#244b75 0%,#102b4b 42%,#061426 100%);
+  }
+  .glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 65%,#e8b94a22,transparent 42%)}
+  .stars{position:fixed;inset:0;pointer-events:none;background-image:
+    radial-gradient(2px 2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 82% 14%,#fff,transparent),
+    radial-gradient(2px 2px at 71% 34%,#fff,transparent),radial-gradient(1px 1px at 28% 52%,#fff,transparent),
+    radial-gradient(2px 2px at 91% 66%,#fff,transparent),radial-gradient(1px 1px at 7% 77%,#fff,transparent);
+    background-size:320px 260px;opacity:.8}
+  .snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+  .flake{position:absolute;top:-12px;color:#fff;opacity:.9;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+  @keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg)}}
+  main{position:relative;z-index:1;width:min(92vw,760px);padding:34px 22px 42px}
+  .eyebrow{letter-spacing:.38em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#f5d98b}
+  h1{font-size:clamp(38px,8vw,72px);line-height:1.05;margin:14px 0;color:#fff4d1;text-shadow:0 0 18px #ffd66b88,0 4px 0 #8b1e2d}
+  .subtitle{font:16px/1.7 Arial,sans-serif;color:#e7efff;margin:0 auto 22px;max-width:540px}
+  .tree{font-size:clamp(130px,28vw,220px);line-height:1.1;filter:drop-shadow(0 0 24px #55e69a55);animation:sway 4s ease-in-out infinite;transform-origin:50% 90%}
+  @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+  .lights{font-size:25px;letter-spacing:9px;margin:0 0 8px;animation:twinkle 1.4s infinite alternate}
+  @keyframes twinkle{from{filter:brightness(.75)}to{filter:brightness(1.6);text-shadow:0 0 14px #ffe58a}}
+  .message{margin:12px auto 24px;padding:18px 20px;max-width:570px;border:1px solid #f4d78a77;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px);box-shadow:0 12px 45px #0004}
+  .message p{margin:0;font-size:clamp(17px,3vw,21px);line-height:1.65;color:#fff5df}
+  .from{margin-top:12px;color:#f5d98b;font:12px Arial,sans-serif;letter-spacing:.12em}
+  button{border:0;border-radius:999px;padding:13px 22px;background:linear-gradient(135deg,#ffe6a1,#d9a63d);color:#542017;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 7px 24px #0005;transition:transform .2s}
+  button:hover{transform:translateY(-3px) scale(1.03)}
+  #surprise{min-height:28px;margin-top:17px;color:#ffe7a8;font:15px Arial,sans-serif}
+  .ground{position:fixed;bottom:-55px;left:-5%;width:110%;height:130px;background:#f5fbff;border-radius:50% 50% 0 0;box-shadow:0 -10px 35px #dff4ff55}
+  .ornament{position:fixed;top:0;width:2px;height:95px;background:#d7bd7b;opacity:.8}
+  .ornament:after{content:"";position:absolute;bottom:-20px;left:-13px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6c8,#d52c43 45%,#74152a);box-shadow:0 0 20px #f44}
+  .o1{left:12%}.o2{right:13%;height:125px}.o2:after{background:radial-gradient(circle at 35% 30%,#fff6c8,#2ab878 45%,#126344);box-shadow:0 0 20px #3f8}
+  footer{position:relative;z-index:2;margin-top:26px;color:#c8d6e8;font:11px Arial,sans-serif;letter-spacing:.12em}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="stars"></div><div class="snow" id="snow"></div>
+<div class="ornament o1"></div><div class="ornament o2"></div>
+<main>
+  <div class="eyebrow">✦ Merry Christmas · 2026 ✦</div>
+  <h1>Giáng Sinh An Lành</h1>
+  <p class="subtitle">Mùa đông đã đến, mang theo ánh đèn lung linh, những điều ước nhỏ và thật nhiều yêu thương.</p>
+  <div class="lights">✨ 🔴 ✨ 🟡 ✨ 🔴 ✨</div>
+  <div class="tree" aria-label="Cây thông Noel">🎄</div>
+  <div class="message">
+    <p>Chúc bạn một mùa Giáng Sinh thật ấm áp,<br>
+    luôn vui vẻ, bình an và gặp thật nhiều điều may mắn.<br>
+    Mong mọi ước mơ của bạn đều sẽ thành hiện thực! ❤️</p>
+    <div class="from">WITH LOVE & WARM WISHES</div>
+  </div>
+  <button onclick="surprise()">🎁 Nhấn để nhận lời chúc</button>
+  <div id="surprise" aria-live="polite"></div>
+  <footer>❄️ LET IT SNOW · SPREAD THE JOY · ❄️</footer>
+</main>
+<div class="ground"></div>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<75;i++){
+  const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';
+  f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*15)+'px';
+  f.style.animationDuration=(6+Math.random()*11)+'s';f.style.animationDelay=(-Math.random()*16)+'s';
+  f.style.opacity=.35+Math.random()*.65;snow.appendChild(f);
+}
+const wishes=[
+ '🎅 Ông già Noel gửi bạn một túi đầy niềm vui!',
+ '🌟 Chúc bạn luôn tỏa sáng và thành công trên con đường mình chọn!',
+ '❤️ Mong trái tim bạn luôn ấm áp dù ngoài trời có lạnh đến đâu.',
+ '🎄 Một mùa Noel đáng nhớ và một năm mới rực rỡ đang chờ bạn!'
+];
+function surprise(){document.getElementById('surprise').textContent=wishes[Math.floor(Math.random()*wishes.length)];}
+</script>
+</body>
+</html>
