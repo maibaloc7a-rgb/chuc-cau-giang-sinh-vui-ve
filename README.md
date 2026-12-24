@@ -4,7 +4,7 @@ Một trang HTML chúc mừng Giáng Sinh với hiệu ứng tuyết rơi, cây 
 
 ## 📥 Cách tải file HTML (Raw)
 
-1. Mở file `index.html` trong repository.
+1. Mở file `giang_sinh_ruc_ro.html` trong repository.
 2. Nhấn nút **Raw** ở góc trên bên phải.
 3. Khi trang mã HTML hiện ra, nhấn `Ctrl + S` để tải file về máy.
 4. Chọn nơi lưu file và nhấn **Save**.
