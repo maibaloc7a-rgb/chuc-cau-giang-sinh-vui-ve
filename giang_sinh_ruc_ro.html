@@ -1,81 +1,23 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Giáng Sinh An Lành 🎄</title>
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giáng Sinh — Lời chúc dành tặng cậu</title>
 <style>
-  *{box-sizing:border-box}
-  html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif;color:#fff}
-  body{
-    min-height:100vh;overflow-x:hidden;display:grid;place-items:center;text-align:center;
-    background:radial-gradient(ellipse at 50% 15%,#244b75 0%,#102b4b 42%,#061426 100%);
-  }
-  .glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 65%,#e8b94a22,transparent 42%)}
-  .stars{position:fixed;inset:0;pointer-events:none;background-image:
-    radial-gradient(2px 2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 82% 14%,#fff,transparent),
-    radial-gradient(2px 2px at 71% 34%,#fff,transparent),radial-gradient(1px 1px at 28% 52%,#fff,transparent),
-    radial-gradient(2px 2px at 91% 66%,#fff,transparent),radial-gradient(1px 1px at 7% 77%,#fff,transparent);
-    background-size:320px 260px;opacity:.8}
-  .snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-  .flake{position:absolute;top:-12px;color:#fff;opacity:.9;animation:fall linear infinite;text-shadow:0 0 8px #fff}
-  @keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg)}}
-  main{position:relative;z-index:1;width:min(92vw,760px);padding:34px 22px 42px}
-  .eyebrow{letter-spacing:.38em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#f5d98b}
-  h1{font-size:clamp(38px,8vw,72px);line-height:1.05;margin:14px 0;color:#fff4d1;text-shadow:0 0 18px #ffd66b88,0 4px 0 #8b1e2d}
-  .subtitle{font:16px/1.7 Arial,sans-serif;color:#e7efff;margin:0 auto 22px;max-width:540px}
-  .tree{font-size:clamp(130px,28vw,220px);line-height:1.1;filter:drop-shadow(0 0 24px #55e69a55);animation:sway 4s ease-in-out infinite;transform-origin:50% 90%}
-  @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-  .lights{font-size:25px;letter-spacing:9px;margin:0 0 8px;animation:twinkle 1.4s infinite alternate}
-  @keyframes twinkle{from{filter:brightness(.75)}to{filter:brightness(1.6);text-shadow:0 0 14px #ffe58a}}
-  .message{margin:12px auto 24px;padding:18px 20px;max-width:570px;border:1px solid #f4d78a77;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px);box-shadow:0 12px 45px #0004}
-  .message p{margin:0;font-size:clamp(17px,3vw,21px);line-height:1.65;color:#fff5df}
-  .from{margin-top:12px;color:#f5d98b;font:12px Arial,sans-serif;letter-spacing:.12em}
-  button{border:0;border-radius:999px;padding:13px 22px;background:linear-gradient(135deg,#ffe6a1,#d9a63d);color:#542017;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 7px 24px #0005;transition:transform .2s}
-  button:hover{transform:translateY(-3px) scale(1.03)}
-  #surprise{min-height:28px;margin-top:17px;color:#ffe7a8;font:15px Arial,sans-serif}
-  .ground{position:fixed;bottom:-55px;left:-5%;width:110%;height:130px;background:#f5fbff;border-radius:50% 50% 0 0;box-shadow:0 -10px 35px #dff4ff55}
-  .ornament{position:fixed;top:0;width:2px;height:95px;background:#d7bd7b;opacity:.8}
-  .ornament:after{content:"";position:absolute;bottom:-20px;left:-13px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6c8,#d52c43 45%,#74152a);box-shadow:0 0 20px #f44}
-  .o1{left:12%}.o2{right:13%;height:125px}.o2:after{background:radial-gradient(circle at 35% 30%,#fff6c8,#2ab878 45%,#126344);box-shadow:0 0 20px #3f8}
-  footer{position:relative;z-index:2;margin-top:26px;color:#c8d6e8;font:11px Arial,sans-serif;letter-spacing:.12em}
-</style>
-</head>
-<body>
-<div class="glow"></div><div class="stars"></div><div class="snow" id="snow"></div>
-<div class="ornament o1"></div><div class="ornament o2"></div>
-<main>
-  <div class="eyebrow">✦ Merry Christmas · 2026 ✦</div>
-  <h1>Giáng Sinh An Lành</h1>
-  <p class="subtitle">Mùa đông đã đến, mang theo ánh đèn lung linh, những điều ước nhỏ và thật nhiều yêu thương.</p>
-  <div class="lights">✨ 🔴 ✨ 🟡 ✨ 🔴 ✨</div>
-  <div class="tree" aria-label="Cây thông Noel">🎄</div>
-  <div class="message">
-    <p>Chúc cậu một mùa Giáng Sinh thật ấm áp,<br>
-    luôn vui vẻ, bình an và gặp thật nhiều điều may mắn.<br>
-    Mong mọi ước mơ của cậu đều sẽ thành hiện thực! ❤️</p>
-    <div class="from">WITH LOVE & WARM WISHES</div>
-  </div>
-  <button onclick="surprise()">🎁 Nhấn để nhận lời chúc</button>
-  <div id="surprise" aria-live="polite"></div>
-  <footer>❄️ LET IT SNOW · SPREAD THE JOY · ❄️</footer>
-</main>
-<div class="ground"></div>
+*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;color:#fff5df;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 10%,#315c78,#102b40 48%,#061522);display:grid;place-items:center}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}.flake{position:absolute;top:-20px;color:white;text-shadow:0 0 9px white;animation:fall linear infinite}@keyframes fall{to{transform:translate(35px,110vh) rotate(360deg)}}
+.deck{width:min(94vw,1000px);height:min(88vh,760px);position:relative;z-index:1}.slide{display:none;height:100%;padding:clamp(24px,6vw,70px);border:1px solid #f6d98b88;border-radius:28px;background:linear-gradient(145deg,#ffffff19,#ffffff06);box-shadow:0 25px 80px #0008,inset 0 0 60px #f5d58b0b;text-align:center;align-items:center;justify-content:center;flex-direction:column;overflow:auto}.slide.active{display:flex;animation:in .5s ease}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.k{font:11px Arial;letter-spacing:.35em;color:#f6d98b;text-transform:uppercase;margin-bottom:20px}h1{font-size:clamp(44px,8vw,86px);line-height:1.03;color:#fff0c8;text-shadow:0 0 25px #ffcf6c66,0 4px #752238;margin:0 0 22px}h2{font-size:clamp(31px,5.4vw,57px);line-height:1.1;color:#ffe7ad;margin:0 0 24px}p{font-size:clamp(16px,2.2vw,22px);line-height:1.75;max-width:760px;margin:0 auto 14px}.emoji{font-size:clamp(75px,13vw,125px);margin:5px 0 18px;filter:drop-shadow(0 0 20px #f6d98b66)}.orn{color:#f6d98b;letter-spacing:.7em;font-size:22px;margin:10px}.sig{color:#f6d98b;font-style:italic;font-size:22px;margin-top:20px}.small{font:12px Arial;letter-spacing:.2em;color:#e8cd8d;margin-top:20px}
+nav{position:fixed;z-index:5;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;background:#061522dd;border:1px solid #f6d98b66;border-radius:30px;padding:9px 12px}button{border:0;border-radius:25px;padding:11px 17px;background:linear-gradient(135deg,#fff0bd,#d8aa51);font-weight:bold;cursor:pointer;color:#44252a}button:disabled{opacity:.35}#count{font:12px Arial;color:#f6d98b;min-width:40px;text-align:center}#bar{position:fixed;top:0;left:0;height:3px;background:#f6d98b;z-index:6;transition:width .3s}
+@media(max-height:620px){.deck{height:84vh}.slide{padding:18px}p{font-size:15px;line-height:1.5}.emoji{font-size:58px;margin:0}h2{margin-bottom:12px}.k{margin-bottom:8px}}
+</style></head><body><div id="snow"></div><div id="bar"></div>
+<main class="deck">
+<section class="slide active"><div class="k">A little presentation of love · 2026</div><div class="emoji">🎄</div><h1>Merry<br>Christmas</h1><div class="orn">✧ ✧ ✧</div><p>Một mùa Giáng Sinh nữa lại về — mang theo ánh đèn lấp lánh, những giai điệu dịu dàng và vô vàn điều ước tốt đẹp.</p><div class="small">DÀNH TẶNG CẬU · WITH WARMEST WISHES</div></section>
+<section class="slide"><div class="k">01 · A warm December</div><h2>Gửi cậu,<br>người đặc biệt</h2><div class="emoji">💌</div><p>Giữa những ngày cuối năm bận rộn, mong cậu có thể dành một chút thời gian để chậm lại, hít thở thật sâu và cảm nhận sự dịu dàng của mùa đông.</p><p>Mong rằng khi đọc những dòng này, cậu sẽ mỉm cười — bởi đâu đó vẫn luôn có những lời chúc chân thành được gửi đến cậu.</p><div class="small">SOME WORDS, JUST FOR YOU</div></section>
+<section class="slide"><div class="k">02 · Peace & happiness</div><h2>Mong cậu luôn<br>bình an và hạnh phúc</h2><div class="orn">✧ ❄ ✧</div><p>Chúc cậu có một mùa Noel thật ấm áp. Mong những lo âu sẽ nhẹ nhàng tan đi như bông tuyết, những muộn phiền được thay bằng tiếng cười và mỗi ngày thức dậy đều có một điều nhỏ bé khiến cậu thấy vui.</p><p>Chúc cậu luôn khỏe mạnh, bình an, được yêu thương và luôn có đủ can đảm để bước tiếp, kể cả trong những ngày không dễ dàng.</p></section>
+<section class="slide"><div class="k">03 · Dreams come true</div><h2>Ước mơ của cậu<br>xứng đáng được tỏa sáng</h2><div class="emoji">⭐</div><p>Mong những mục tiêu cậu đang ấp ủ sẽ dần trở thành hiện thực. Nếu có lúc mệt mỏi, hãy nhớ rằng mỗi bước tiến nhỏ đều đáng tự hào và không hành trình nào cần phải hoàn hảo ngay từ đầu.</p><p>Chúc cậu luôn giữ được sự tò mò, lòng nhiệt huyết và niềm tin vào chính mình. Phía trước còn rất nhiều cơ hội đẹp đang chờ cậu khám phá.</p></section>
+<section class="slide"><div class="k">04 · Little things matter</div><h2>Chúc cậu có thật nhiều<br>điều giản dị mà đẹp đẽ</h2><div class="orn">✧ ❄ ✧</div><p>Một buổi sáng thức dậy với tâm trạng tốt.</p><p>Một bài hát yêu thích vang lên đúng lúc.</p><p>Một người bạn luôn sẵn lòng lắng nghe.</p><p>Và thật nhiều khoảnh khắc khiến cậu nhận ra: cuộc sống vẫn luôn đáng yêu.</p><div class="sig">May your days be merry and bright.</div></section>
+<section class="slide"><div class="k">05 · A new chapter</div><h2>Khép lại năm cũ,<br>đón chờ điều mới</h2><div class="emoji">🎁</div><p>Mong cậu có thể tự hào về những gì mình đã cố gắng trong năm qua — cả những thành công rực rỡ lẫn những lần âm thầm đứng dậy sau vấp ngã.</p><p>Chúc năm mới của cậu mở ra với nhiều cơ hội, những cuộc gặp gỡ đáng quý, những trải nghiệm thú vị và thật nhiều lý do để mỉm cười.</p></section>
+<section class="slide"><div class="k">With all my heart</div><div class="emoji">❤️</div><h1>Giáng Sinh<br>an lành nhé!</h1><p>Chúc cậu luôn được bao quanh bởi yêu thương, luôn tìm thấy ánh sáng ngay cả trong những ngày nhiều mây và không bao giờ quên rằng bản thân cậu cũng là một món quà tuyệt vời.</p><p>Chúc cậu một mùa Giáng Sinh lung linh, ấm áp và đáng nhớ. Cảm ơn cậu vì đã hiện diện — mong những điều tốt đẹp nhất sẽ đến với cậu.</p><div class="sig">Merry Christmas & Happy New Year! 🎄</div></section>
+</main><nav><button id="prev">← Trước</button><span id="count">1 / 7</span><button id="next">Tiếp →</button></nav>
 <script>
-const snow=document.getElementById('snow');
-for(let i=0;i<75;i++){
-  const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';
-  f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*15)+'px';
-  f.style.animationDuration=(6+Math.random()*11)+'s';f.style.animationDelay=(-Math.random()*16)+'s';
-  f.style.opacity=.35+Math.random()*.65;snow.appendChild(f);
-}
-const wishes=[
- '🎅 Ông già Noel gửi cậu một túi đầy niềm vui!',
- '🌟 Chúc cậu luôn tỏa sáng và thành công trên con đường mình chọn!',
- '❤️ Mong trái tim cậu luôn ấm áp dù ngoài trời có lạnh đến đâu.',
- '🎄 Một mùa Noel đáng nhớ và một năm mới rực rỡ đang chờ cậu!'
-];
-function surprise(){document.getElementById('surprise').textContent=wishes[Math.floor(Math.random()*wishes.length)];}
-</script>
-</body>
-</html>
+const slides=[...document.querySelectorAll('.slide')];let n=0;function show(x){n=Math.max(0,Math.min(slides.length-1,x));slides.forEach((s,i)=>s.classList.toggle('active',i===n));document.getElementById('count').textContent=(n+1)+' / '+slides.length;prev.disabled=n===0;next.disabled=n===slides.length-1;document.getElementById('bar').style.width=((n+1)/slides.length*100)+'%'}function move(d){show(n+d)}const prev=document.getElementById('prev'),next=document.getElementById('next');prev.onclick=()=>move(-1);next.onclick=()=>move(1);document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();move(1)}if(e.key==='ArrowLeft')move(-1)});let sx=0;document.addEventListener('touchstart',e=>sx=e.changedTouches[0].screenX,{passive:true});document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].screenX-sx;if(Math.abs(dx)>55)move(dx<0?1:-1)},{passive:true});for(let i=0;i<65;i++){let f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.45?'❄':'·';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*15)+'px';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.opacity=.35+Math.random()*.6;document.getElementById('snow').appendChild(f)}show(0);
+</script></body></html>
