@@ -11,7 +11,9 @@ Một trang HTML chúc mừng Giáng Sinh với hiệu ứng tuyết rơi, cây 
 
 ### 🔗 Tải trực tiếp
 
-Bạn cũng có thể nhấn vào nút **Raw**, sau đó nhấn chuột phải và chọn **Save as...** để lưu file HTML.
+Cậu cũng có thể nhấn vào nút **Raw**, sau đó nhấn chuột phải và chọn **Save as...** để lưu file HTML.
+
+Hoặc bên cạnh **Raw** nhấn chuột trái vào nút có tên **Download raw file**. Giờ thì cậu chỉ cần chạy file thôi!
 
 ## 🌐 Xem website
 
